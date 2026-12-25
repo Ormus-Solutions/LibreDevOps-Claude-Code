@@ -2,6 +2,13 @@
 
 AWS CDK, CloudFormation, VPC design, ECS/EKS, RDS, IAM, and Well-Architected patterns for production AWS infrastructure.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install aws-infrastructure@libre-devops
+```
+
 ## Components
 
 - **Agent**: `aws-architect` -- Designs three-tier VPCs, ECS services, Aurora clusters, IAM policies, and CDK stacks

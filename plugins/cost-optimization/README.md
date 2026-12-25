@@ -2,6 +2,13 @@
 
 FinOps Framework, AWS Cost Explorer, Savings Plans, Spot instances, Infracost CI, rightsizing, and tagging enforcement.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install cost-optimization@libre-devops
+```
+
 ## Components
 
 - **Agent**: `finops-analyst` -- Savings Plans vs RIs, Spot interruption handling, S3 lifecycle, NAT Gateway reduction

@@ -2,6 +2,13 @@
 
 HCL module authoring, S3 remote state with DynamoDB locking, for_each patterns, Terragrunt DRY configs, drift detection, and Terraform CI/CD.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install terraform-patterns@libre-devops
+```
+
 ## Components
 
 - **Agent**: `terraform-engineer` -- Module structure, variable validation, state management, for_each vs count, Terragrunt, lifecycle rules

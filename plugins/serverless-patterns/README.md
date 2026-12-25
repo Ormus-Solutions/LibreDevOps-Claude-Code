@@ -2,6 +2,13 @@
 
 AWS Lambda, API Gateway, Step Functions, EventBridge, SQS event-driven patterns, DynamoDB single-table design, and cold start optimization.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install serverless-patterns@libre-devops
+```
+
 ## Components
 
 - **Agent**: `serverless-architect` -- Lambda best practices, API Gateway REST vs HTTP, Step Functions workflow design, cold start mitigation, when NOT to use serverless

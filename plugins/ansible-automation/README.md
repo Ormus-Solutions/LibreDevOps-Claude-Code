@@ -2,6 +2,13 @@
 
 Ansible playbooks, roles, dynamic inventory, Vault encryption, and Molecule testing for infrastructure automation.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install ansible-automation@libre-devops
+```
+
 ## Components
 
 - **Agent**: `ansible-engineer` -- Designs idempotent playbooks and roles, enforces module-over-shell, manages Vault secrets

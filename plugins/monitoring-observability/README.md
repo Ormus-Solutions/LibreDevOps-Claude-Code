@@ -2,6 +2,13 @@
 
 Prometheus, Grafana, Thanos, OpenTelemetry, SLO alerting, and distributed tracing with Tempo/Jaeger.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install monitoring-observability@libre-devops
+```
+
 ## Components
 
 - **Agent**: `observability-engineer` -- PromQL, SLO burn rate alerting, OTel instrumentation, cardinality management, Thanos multi-cluster

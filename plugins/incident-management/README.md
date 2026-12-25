@@ -2,6 +2,13 @@
 
 P1-P4 severity matrix, on-call rotation (PagerDuty/OpsGenie), SLO burn rate alerting, postmortem templates, and runbook structure.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install incident-management@libre-devops
+```
+
 ## Components
 
 - **Agent**: `incident-commander` -- Severity classification, response coordination, burn rate alerting, blameless postmortems

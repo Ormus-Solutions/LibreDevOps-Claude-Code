@@ -2,6 +2,13 @@
 
 HashiCorp Vault, External Secrets Operator (ESO), SOPS, Sealed Secrets, AWS Secrets Manager, and automatic secret rotation.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install secret-management@libre-devops
+```
+
 ## Components
 
 - **Agent**: `secrets-engineer` -- Dynamic secrets with Vault, ESO sync patterns, SOPS GitOps workflow, zero-downtime rotation

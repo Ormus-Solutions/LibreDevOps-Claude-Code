@@ -2,6 +2,13 @@
 
 ECR, GHCR, Harbor -- image building, vulnerability scanning (Trivy), Cosign signing, multi-arch builds, and lifecycle policies.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install container-registry@libre-devops
+```
+
 ## Components
 
 - **Agent**: `registry-manager` -- Image supply chain security, ECR lifecycle policies, multi-arch builds, signing strategy

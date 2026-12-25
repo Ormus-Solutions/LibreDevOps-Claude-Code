@@ -2,6 +2,13 @@
 
 12-factor config, AWS SSM Parameter Store, Consul KV, feature flags (LaunchDarkly/Unleash), and config schema validation.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install configuration-management@libre-devops
+```
+
 ## Components
 
 - **Agent**: `config-manager` -- Enforces secrets/config/code separation, designs SSM hierarchies, feature flag rollout strategies
