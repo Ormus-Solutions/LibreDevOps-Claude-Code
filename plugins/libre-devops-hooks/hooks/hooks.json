@@ -1,5 +1,5 @@
 {
-  "description": "LibreDevOps hooks: DevOps project context at session start, a confirmation before edits to secret and state files, and infrastructure checks after each edit.",
+  "description": "LibreDevOps hooks: DevOps project context at session start, a confirmation before edits to secret and state files, a confirmation before destructive shell commands, and infrastructure checks after each edit.",
   "hooks": {
     "SessionStart": [
       {
@@ -20,6 +20,16 @@
           {
             "type": "command",
             "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/pre-tool-use.sh\"",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/pre-bash-use.sh\"",
             "timeout": 5
           }
         ]
