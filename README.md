@@ -31,7 +31,7 @@ Twenty-five domain plugins covering Kubernetes, Terraform, cloud platforms, CI/C
 |---|---|
 | **Plugins** | 25 domain plugins (k8s, Terraform, AWS/Azure/GCP, CI/CD, observability, more) plus `libre-devops-hooks` |
 | **Agents** | 25 specialist agents, one per domain plugin |
-| **Commands** | 24 slash commands (every domain plugin except log-management) |
+| **Commands** | 25 slash commands, one per domain plugin |
 | **Skills** | 26 pattern libraries (manifests, modules, pipelines, alert rules) |
 | **Hooks** | Optional: session context, a confirmation before edits to secret and state files, post-edit infrastructure checks |
 
@@ -39,7 +39,7 @@ Twenty-five domain plugins covering Kubernetes, Terraform, cloud platforms, CI/C
 
 ## The 25 plugins
 
-Each domain plugin ships one agent, one slash command (log-management has none), and one or two skills. Install only the ones you use.
+Each domain plugin ships one agent, one slash command, and one or two skills. Install only the ones you use.
 
 ### Infrastructure as code
 
@@ -76,7 +76,7 @@ Each domain plugin ships one agent, one slash command (log-management has none),
 | Plugin | Covers | Agent | Command |
 |---|---|---|---|
 | monitoring-observability | Prometheus, PromQL, Grafana, Thanos, OpenTelemetry, SLOs and burn rate alerts | `observability-engineer` | `/monitor` |
-| log-management | Structured logging, Fluent Bit, Fluentd, Vector, Loki, OpenSearch retention, log alerts | `log-engineer` | none |
+| log-management | Structured logging, Fluent Bit, Fluentd, Vector, Loki, OpenSearch retention, log alerts | `log-engineer` | `/logs` |
 | incident-management | Severity levels, on-call, status updates, SLO burn rate alerts, runbooks, postmortems | `incident-commander` | `/incident` |
 | backup-disaster-recovery | RTO/RPO, 3-2-1 backups, pgBackRest, Velero, AWS Backup, DR runbooks and drills | `dr-planner` | `/backup-plan` |
 | load-balancing | NGINX, HAProxy, AWS ALB/NLB, ingress controllers, TLS termination, rate limiting, canaries | `lb-engineer` | `/load-balance` |
