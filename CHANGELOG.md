@@ -6,6 +6,8 @@
 
 - An Install section in the `README.md` of each of the 25 domain plugins, with the two lines that add the marketplace and install that plugin: `/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code` and `/plugin install <name>@libre-devops`. ([#13](https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code/pull/13))
 - Fixture tests for the three hook scripts of `libre-devops-hooks`: `tests/hooks/run.sh` runs the 13 cases under `tests/hooks/cases/` and compares each script's output with the case's `expected` file, and `scripts/check.sh` runs it as its first step. ([#14](https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code/pull/14))
+- The `/logs` command of the `log-management` plugin, with four actions (`search`, `pipeline`, `retention`, `alerts`), so each of the 25 domain plugins now ships one slash command. The root `README.md` counts 25 slash commands and lists `/logs` in the log-management row. ([#16](https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code/pull/16))
+- A confirmation before destructive shell commands in `libre-devops-hooks`: `hooks/pre-bash-use.sh`, a second `PreToolUse` entry with matcher `Bash`, asks before Claude runs `terraform destroy`, `tofu destroy`, `terraform apply -auto-approve`, `tofu apply -auto-approve`, `kubectl delete` or `helm uninstall`. It blocks nothing and writes nothing to disk. ([#17](https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code/pull/17))
 
 ### Changed
 
