@@ -47,7 +47,7 @@ claude plugin details <name>@libre-devops
 echo '{"tool_name":"Edit","tool_input":{"file_path":".env"},"cwd":"."}' | bash plugins/libre-devops-hooks/hooks/pre-tool-use.sh
 ```
 
-CI (`.github/workflows/check.yml`, running `bash scripts/check.sh`) runs the same validation and clean-config install for every plugin on every pull request. A first-time contributor's CI run waits until a maintainer approves it.
+`bash scripts/check.sh` is the one check command: it runs the same validation and clean-config install for every plugin. No hosted service runs it on a pull request, so run it locally before you open one. A maintainer runs it on the head of the pull request before a merge.
 
 ## Welcome
 - Plugin deepening (see CHANGELOG maturity matrix)
