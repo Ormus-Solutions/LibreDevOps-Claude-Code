@@ -1,0 +1,6 @@
+{
+  "hookSpecificOutput": {
+    "hookEventName": "PostToolUse",
+    "additionalContext": "LibreDevOps post-edit checks for __PROJECT__/docker-compose.yml:\n- Compose resources: no memory limits. Add mem_limit or deploy.resources.limits.\n- Compose secrets: a database password is hardcoded. Load it from an .env file or Docker secrets.\n- Compose networking: a database port is published on the host. Reach databases over the compose network instead.\n- Compose images: a service uses :latest. Pin a version."
+  }
+}

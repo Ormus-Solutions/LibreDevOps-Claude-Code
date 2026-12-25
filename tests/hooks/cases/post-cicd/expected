@@ -1,0 +1,6 @@
+{
+  "hookSpecificOutput": {
+    "hookEventName": "PostToolUse",
+    "additionalContext": "LibreDevOps post-edit checks for __PROJECT__/.github/workflows/build.yml:\n- CI/CD supply chain: actions pinned to a branch (main, master, latest). Pin to a full commit SHA.\n- CI/CD supply chain: actions pinned to a major tag such as @v4. Pin to a full commit SHA with a version comment.\n- CI/CD permissions: no permissions block. Add top-level permissions to restrict GITHUB_TOKEN.\n- CI/CD: no timeout-minutes. Set one so a hung job cannot hold a runner indefinitely."
+  }
+}

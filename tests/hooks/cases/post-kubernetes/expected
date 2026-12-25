@@ -1,0 +1,6 @@
+{
+  "hookSpecificOutput": {
+    "hookEventName": "PostToolUse",
+    "additionalContext": "LibreDevOps post-edit checks for __PROJECT__/k8s/deployment.yaml:\n- Kubernetes security: privileged container (full host access). Remove unless required, for example by a CNI or storage driver.\n- Kubernetes resources: workload without resource requests and limits.\n- Kubernetes probes: workload without readinessProbe or livenessProbe.\n- Kubernetes images: an image uses :latest. Pin a version or digest for reproducible rollouts and rollbacks.\n- Kubernetes availability: Deployment with 1 replica. Use several replicas and a PodDisruptionBudget for high availability."
+  }
+}

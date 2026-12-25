@@ -1,0 +1,6 @@
+{
+  "hookSpecificOutput": {
+    "hookEventName": "PostToolUse",
+    "additionalContext": "LibreDevOps post-edit checks for __PROJECT__/main.tf:\n- Terraform secrets: a value looks like a hardcoded secret. Reference a secret manager instead (aws_secretsmanager_secret, google_secret_manager_secret, azurerm_key_vault_secret).\n- Terraform state: no remote backend in __PROJECT__. Add a backend block (S3, GCS, Azure Blob) with encryption and locking.\n- Terraform security: a security group allows ingress from 0.0.0.0/0. Restrict the CIDR unless this is a public load balancer on 80/443.\n- Terraform encryption: RDS without storage_encrypted = true.\n- Terraform security: database has publicly_accessible = true. Keep databases in private subnets behind a bastion or VPN.\n- Terraform tags: AWS resources without tags. Add Project, Environment, and ManagedBy tags for cost and ownership tracking.\n- Terraform databases: some database changes force replacement (destroy and recreate). Check terraform plan for 'forces replacement' before applying."
+  }
+}

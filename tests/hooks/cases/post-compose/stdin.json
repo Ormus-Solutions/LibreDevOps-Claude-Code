@@ -1,0 +1,1 @@
+{"hook_event_name":"PostToolUse","tool_name":"Write","tool_input":{"file_path":"__PROJECT__/docker-compose.yml"},"cwd":"__PROJECT__"}

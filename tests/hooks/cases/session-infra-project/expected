@@ -1,0 +1,1 @@
+LibreDevOps: IaC: Terraform; cloud: AWS; containers: Docker, Kubernetes. Check: no remote Terraform backend, Dockerfile runs as root, Dockerfile has no HEALTHCHECK, compose has no resource limits (+2 more). Relevant plugins: aws-infrastructure, docker-orchestration, infrastructure-security, kubernetes-operations, secret-management, terraform-patterns.
