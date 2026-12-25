@@ -9,7 +9,7 @@
 
 ### Changed
 
-- `CONTRIBUTING.md`, the header of `scripts/check.sh` and `.grok/skills/verify-libre-devops/SKILL.md` now say that no hosted service runs `bash scripts/check.sh`: a contributor runs it locally before opening a pull request, and a maintainer runs it on the head of the pull request before a merge. ([#15](https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code/pull/15))
+- `CONTRIBUTING.md`, the header of `scripts/check.sh` and `.grok/skills/verify-libre-devops/SKILL.md` now say that a contributor runs `bash scripts/check.sh` locally before opening a pull request and that a maintainer runs it on the head of the pull request before a merge; the first two also say that no hosted service runs it. ([#15](https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code/pull/15))
 
 ## [1.1.0] - 2026-09-30
 
