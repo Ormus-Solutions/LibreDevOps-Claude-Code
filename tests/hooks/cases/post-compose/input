@@ -1,0 +1,7 @@
+services:
+  db:
+    image: postgres:latest
+    environment:
+      POSTGRES_PASSWORD: fixturepassword
+    ports:
+      - "5432:5432"

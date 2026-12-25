@@ -1,0 +1,6 @@
+{
+  "hookSpecificOutput": {
+    "hookEventName": "PostToolUse",
+    "additionalContext": "LibreDevOps post-edit checks for __PROJECT__/Dockerfile:\n- Docker security: no USER instruction, so the container runs as root. Add a non-root USER after installing packages.\n- Docker images: a base image uses :latest. Pin a specific version.\n- Docker health: no HEALTHCHECK instruction.\n- Docker Node: uses npm install. Use npm ci for deterministic installs from the lockfile.\n- Docker build: no .dockerignore next to the Dockerfile. Exclude .git, node_modules, and .env files from the build context."
+  }
+}

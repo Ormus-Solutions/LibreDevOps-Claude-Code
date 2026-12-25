@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fixture-web
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: fixture-web
+  template:
+    metadata:
+      labels:
+        app: fixture-web
+    spec:
+      containers:
+        - name: web
+          image: nginx:latest
+          securityContext:
+            privileged: true

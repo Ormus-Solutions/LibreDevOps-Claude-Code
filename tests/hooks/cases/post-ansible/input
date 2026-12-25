@@ -1,0 +1,4 @@
+---
+ansible_user: deploy
+ansible_become_password: fixturepassword
+db_password: "fixturepassword"

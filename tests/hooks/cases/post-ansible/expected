@@ -1,0 +1,6 @@
+{
+  "hookSpecificOutput": {
+    "hookEventName": "PostToolUse",
+    "additionalContext": "LibreDevOps post-edit checks for __PROJECT__/group_vars/all.yml:\n- Ansible secrets: plaintext connection credentials. Encrypt them with ansible-vault encrypt_string.\n- Ansible secrets: a variable looks like a plaintext secret. Encrypt it with Ansible Vault."
+  }
+}

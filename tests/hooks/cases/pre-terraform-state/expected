@@ -1,0 +1,7 @@
+{
+  "hookSpecificOutput": {
+    "hookEventName": "PreToolUse",
+    "permissionDecision": "ask",
+    "permissionDecisionReason": "LibreDevOps: terraform.tfstate is Terraform state. Editing it by hand can corrupt state; prefer terraform state mv, terraform state rm, or terraform import."
+  }
+}

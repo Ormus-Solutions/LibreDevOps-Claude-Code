@@ -15,6 +15,9 @@ SCRATCH="$(mktemp -d)"
 trap 'rm -rf "$SCRATCH"' EXIT
 step() { printf '\n== %s\n' "$*"; }
 
+step "Hooks: the fixture tests pass"
+bash tests/hooks/run.sh
+
 step "Claude Code: the marketplace manifest validates"
 claude plugin validate .
 
