@@ -9,11 +9,14 @@
 #   - kubectl delete
 #   - helm uninstall
 #
-# The command line is cut at &&, ||, ;, |, newlines, parentheses and backticks.
-# A part matches when its first word is one of the four tools (after sudo, env,
-# time, command, exec, xargs and VAR=value words) and the destructive word is
-# one of its later words, so flags may stand between them
-# (terraform -chdir=infra destroy).
+# The command line is cut at &, |, ;, <, >, newlines, parentheses and backticks.
+# A part matches when its first word is one of the four tools and the
+# destructive word is one of its later words, so flags may stand between them
+# (terraform -chdir=infra destroy). Before the tool, these words are skipped:
+# VAR=value, flags, and the shell words if, then, elif, else, while, until,
+# do, { and !. After a wrapper (sudo, doas, env, time, command, exec, xargs,
+# timeout, nohup, nice) the tool may be any later word of the part, so the
+# wrapper's own options do not hide it (sudo -u deploy terraform destroy).
 # Every other command passes through silently, also one that only mentions
 # the words (echo terraform destroy, grep -r "kubectl delete" docs/).
 #
@@ -35,9 +38,11 @@ CMD="$(jq -r '.tool_input.command // empty' <<<"$INPUT" 2>/dev/null || true)"
 [[ -n "$CMD" ]] || exit 0
 
 NL=$'\n'
-PARTS="${CMD//&&/$NL}"
+PARTS="${CMD//&/$NL}"
 PARTS="${PARTS//;/$NL}"
 PARTS="${PARTS//|/$NL}"
+PARTS="${PARTS//</$NL}"
+PARTS="${PARTS//>/$NL}"
 PARTS="${PARTS//(/$NL}"
 PARTS="${PARTS//)/$NL}"
 PARTS="${PARTS//\`/$NL}"
@@ -47,15 +52,23 @@ while IFS= read -r PART; do
   IFS=$' \t' read -r -a WORDS <<<"$PART" || true
   COUNT=${#WORDS[@]}
   i=0
+  WRAPPED=""
   while [[ $i -lt $COUNT ]]; do
     case "${WORDS[$i]}" in
-      sudo|env|time|command|exec|xargs|-*|[A-Za-z_]*=*) i=$((i + 1)) ;;
+      if|then|elif|else|while|until|do|'{'|'!'|-*|[A-Za-z_]*=*) i=$((i + 1)) ;;
+      sudo|doas|env|time|command|exec|xargs|timeout|nohup|nice) WRAPPED=1; i=$((i + 1)) ;;
       *) break ;;
     esac
   done
-  [[ $i -lt $COUNT ]] || continue
-  TOOL_BIN="${WORDS[$i]##*/}"
-  case "$TOOL_BIN" in terraform|tofu|kubectl|helm) ;; *) continue ;; esac
+  TOOL_BIN=""
+  while [[ $i -lt $COUNT ]]; do
+    case "${WORDS[$i]##*/}" in
+      terraform|tofu|kubectl|helm) TOOL_BIN="${WORDS[$i]##*/}"; break ;;
+    esac
+    [[ -n "$WRAPPED" ]] || break
+    i=$((i + 1))
+  done
+  [[ -n "$TOOL_BIN" ]] || continue
 
   SHOWN="$TOOL_BIN"
   HAS_DESTROY="" HAS_APPLY="" HAS_AUTO="" HAS_DELETE="" HAS_UNINSTALL=""
