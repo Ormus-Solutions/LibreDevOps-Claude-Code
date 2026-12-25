@@ -26,9 +26,16 @@ A row is `hallmarked` when its seal shipped in a release that was verified by in
 | K-18 | `./setup.sh --uninstall` reported a failure for every plugin that was never installed. | [PR #4][pr4], [CHANGELOG 1.0.1 L8][b8] | fracture | filed #3 | Uninstall removes only the plugins `claude plugin list` shows; small | hallmarked |
 | K-19 | The log-management plugin README names a `/logs` command, but the plugin ships no command. | `plugins/log-management/README.md:8`; `plugins/log-management/` has only `agents/` and `skills/`; [pantry queue][queue] atom 3 | hairline | Menu atom `logs` | Add `commands/logs.md` with `description` and `argument-hint`, and name `/logs` in the README row; small | open |
 | K-20 | The `libre-devops-hooks` plugin has not run inside a live Grok Build session, so its runtime behavior there is unverified. | `grok plugin validate plugins/libre-devops-hooks` passes and lists hooks (grok 1.0.44). *Inferred*: Grok's hooks guide shows a camelCase stdin envelope (`toolName`, `toolInput`, Grok tool names); fed that envelope for a `.env` edit, `pre-tool-use.sh` prints nothing, while the Claude Code envelope gets `ask`. | hairline | new | Read both envelopes (`.tool_name // .toolName`, `.tool_input // .toolInput`) and Grok tool names, then record each hook's output in a live Grok session; small | open |
+| K-21 | 25 of the 26 plugin READMEs had no install line, so a reader of a plugin's own page could not see how to install it. | `git grep -L 'plugin install' 48a7de9 -- 'plugins/*/README.md'` lists 25 files; [PR #13][pr13] | hairline | none | An Install section in each of the 25 READMEs with the `/plugin marketplace add` and `/plugin install <name>@libre-devops` lines; medium | sealed |
+| K-22 | The three hook scripts of `libre-devops-hooks` had no tests, so a change to their output could merge unseen. | `git ls-tree -r --name-only 48a7de9 -- tests` prints nothing; [PR #14][pr14] | hairline | none | `tests/hooks/run.sh` with 13 fixture cases under `tests/hooks/cases/`, run as the first step of `scripts/check.sh`; medium | sealed |
+| K-23 | Three files named a hosted CI workflow, `.github/workflows/check.yml`, that [PR #12][pr12] removed. | [CONTRIBUTING.md L50][c50], [scripts/check.sh L2-L3][c2], [.grok/skills/verify-libre-devops/SKILL.md L74][c74]; [PR #15][pr15] | hairline | none | All three say the check runs locally and that a maintainer runs it on the head of a pull request before a merge; small | sealed |
 
 [pr2]: https://github.com/HermeticOrmus/LibreDevOps-Claude-Code/pull/2
 [pr4]: https://github.com/HermeticOrmus/LibreDevOps-Claude-Code/pull/4
+[pr12]: https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code/pull/12
+[pr13]: https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code/pull/13
+[pr14]: https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code/pull/14
+[pr15]: https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code/pull/15
 [a5]: https://github.com/HermeticOrmus/LibreDevOps-Claude-Code/blob/4b02f685d0bb2addbce0c21998577fd3b6f270ff/CHANGELOG.md?plain=1#L5
 [a10]: https://github.com/HermeticOrmus/LibreDevOps-Claude-Code/blob/4b02f685d0bb2addbce0c21998577fd3b6f270ff/CHANGELOG.md?plain=1#L10
 [a11]: https://github.com/HermeticOrmus/LibreDevOps-Claude-Code/blob/4b02f685d0bb2addbce0c21998577fd3b6f270ff/CHANGELOG.md?plain=1#L11
@@ -43,6 +50,9 @@ A row is `hallmarked` when its seal shipped in a release that was verified by in
 [a29]: https://github.com/HermeticOrmus/LibreDevOps-Claude-Code/blob/4b02f685d0bb2addbce0c21998577fd3b6f270ff/CHANGELOG.md?plain=1#L29
 [b7]: https://github.com/HermeticOrmus/LibreDevOps-Claude-Code/blob/a810d2fa0d4f1191a79246c0443f0166129d97dc/CHANGELOG.md?plain=1#L7
 [b8]: https://github.com/HermeticOrmus/LibreDevOps-Claude-Code/blob/a810d2fa0d4f1191a79246c0443f0166129d97dc/CHANGELOG.md?plain=1#L8
+[c50]: https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code/blob/48a7de9bd9f3f20e72f4c794a096d80f8f0a34a2/CONTRIBUTING.md?plain=1#L50
+[c2]: https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code/blob/48a7de9bd9f3f20e72f4c794a096d80f8f0a34a2/scripts/check.sh#L2-L3
+[c74]: https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code/blob/48a7de9bd9f3f20e72f4c794a096d80f8f0a34a2/.grok/skills/verify-libre-devops/SKILL.md?plain=1#L74
 [queue]: pantry/2026-09-30-pantry-queue.md
 
 <p align="center"><img src="https://brand.ormus.solutions/assets/marks/kintsugi-mark.svg" alt="Kintsugi mark" width="48" /></p>
