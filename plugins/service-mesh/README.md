@@ -2,6 +2,13 @@
 
 Istio mTLS, traffic management (VirtualService/DestinationRule), circuit breaking, Linkerd, Envoy proxy debugging, and L7 authorization policies.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install service-mesh@libre-devops
+```
+
 ## Components
 
 - **Agent**: `mesh-engineer` -- Istio vs Linkerd selection, mTLS configuration, circuit breaker tuning, traffic splitting, JWT at the mesh level

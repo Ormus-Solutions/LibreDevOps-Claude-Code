@@ -2,6 +2,13 @@
 
 GKE Autopilot, Cloud Run, Cloud SQL, Workload Identity, Terraform Google provider, and Cloud Armor patterns.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install gcp-infrastructure@libre-devops
+```
+
 ## Components
 
 - **Agent**: `gcp-architect` -- Designs GKE clusters, Cloud Run services, Cloud SQL private IP, Workload Identity federation

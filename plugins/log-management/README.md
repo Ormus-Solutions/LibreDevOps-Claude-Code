@@ -2,6 +2,13 @@
 
 Structured logging, log aggregation pipelines (Fluent Bit, Vector, Promtail), Loki, OpenSearch/Elasticsearch, and log-based alerting.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install log-management@libre-devops
+```
+
 ## Components
 
 - **Agent**: `log-engineer` -- Pipeline architecture, structured log formats, Loki vs OpenSearch selection, sampling strategy, cardinality control

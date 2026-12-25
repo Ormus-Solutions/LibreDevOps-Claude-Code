@@ -2,6 +2,13 @@
 
 VPC design, CIDR planning, Route53 routing policies, Transit Gateway, security groups, and Kubernetes DNS (CoreDNS/ExternalDNS).
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install networking-dns@libre-devops
+```
+
 ## Components
 
 - **Agent**: `network-engineer` -- VPC three-tier design, TGW vs peering, Route53 failover, security group least privilege

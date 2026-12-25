@@ -2,6 +2,13 @@
 
 Workflows, reusable workflows, composite actions, OIDC cloud auth, matrix builds, and security hardening.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install github-actions@libre-devops
+```
+
 ## Components
 
 - **Agent**: `gha-engineer` -- Designs workflow triggers, job structure, OIDC auth, composite actions, runner selection

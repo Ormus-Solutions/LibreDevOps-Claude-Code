@@ -2,6 +2,13 @@
 
 CIS Benchmarks, Checkov IaC scanning, HashiCorp Vault, AWS Security Hub/GuardDuty, Security Groups, and CloudTrail analysis.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install infrastructure-security@libre-devops
+```
+
 ## Components
 
 - **Agent**: `infrasec-engineer` -- CIS controls, custom Checkov checks, Vault dynamic secrets, GuardDuty remediation

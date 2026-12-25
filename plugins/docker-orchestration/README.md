@@ -2,6 +2,13 @@
 
 Multi-stage Dockerfiles, BuildKit cache optimization, docker-compose with health checks, container security, and image scanning.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install docker-orchestration@libre-devops
+```
+
 ## Components
 
 - **Agent**: `docker-engineer` -- Multi-stage builds, layer caching, non-root users, distroless images, resource limits

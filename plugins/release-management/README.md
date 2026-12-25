@@ -2,6 +2,13 @@
 
 GitOps with ArgoCD, canary deployments with Argo Rollouts, Helm release management, semantic versioning, and blue/green deployments.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install release-management@libre-devops
+```
+
 ## Components
 
 - **Agent**: `release-manager` -- Deployment strategy selection, Argo Rollouts canary with analysis, ArgoCD GitOps, semantic-release automation

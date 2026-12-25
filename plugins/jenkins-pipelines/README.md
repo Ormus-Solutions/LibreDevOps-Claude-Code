@@ -2,6 +2,13 @@
 
 Declarative Jenkinsfiles, shared libraries, Kubernetes dynamic agents, JCasC configuration, and pipeline unit testing.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install jenkins-pipelines@libre-devops
+```
+
 ## Components
 
 - **Agent**: `jenkins-engineer` -- Declarative pipeline structure, shared library design, JCasC, Kubernetes agents

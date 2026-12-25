@@ -2,6 +2,13 @@
 
 NGINX, HAProxy, AWS ALB/NLB, Kubernetes Ingress controllers, SSL/TLS termination, rate limiting, and canary traffic splitting.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install load-balancing@libre-devops
+```
+
 ## Components
 
 - **Agent**: `lb-engineer` -- NGINX upstream tuning, HAProxy ACLs, ALB routing rules, nginx-ingress annotations, TLS best practices

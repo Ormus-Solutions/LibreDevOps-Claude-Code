@@ -2,6 +2,13 @@
 
 Azure Bicep/ARM, AKS, App Service, Azure DevOps pipelines, Key Vault, and landing zone governance patterns.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install azure-infrastructure@libre-devops
+```
+
 ## Components
 
 - **Agent**: `azure-architect` -- Designs Bicep modules, AKS workload identity, Key Vault integration, Azure Policy governance

@@ -2,6 +2,13 @@
 
 > Pod design, RBAC, NetworkPolicies, autoscaling, operator patterns. The k8s expertise that separates "works in lab" from "survives production traffic."
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install kubernetes-operations@libre-devops
+```
+
 ## Contents
 
 - **Agent**: `k8s-engineer` — senior Kubernetes operator

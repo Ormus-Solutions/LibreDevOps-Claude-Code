@@ -2,6 +2,13 @@
 
 .gitlab-ci.yml, DAG pipelines with needs:, GitLab environments, SAST/DAST scanning, merge request pipelines, and shared templates.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install gitlab-ci@libre-devops
+```
+
 ## Components
 
 - **Agent**: `gitlab-ci-engineer` -- Designs stages, DAG with `needs:`, rules, environments, cache, security templates

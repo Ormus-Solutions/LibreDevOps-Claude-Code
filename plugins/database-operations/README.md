@@ -2,6 +2,13 @@
 
 PostgreSQL query optimization, EXPLAIN ANALYZE, indexing, VACUUM, pgBouncer, streaming replication, Flyway migrations.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install database-operations@libre-devops
+```
+
 ## Components
 
 - **Agent**: `dba-specialist` -- Reads EXPLAIN ANALYZE, designs indexes, tunes autovacuum, configures pgBouncer

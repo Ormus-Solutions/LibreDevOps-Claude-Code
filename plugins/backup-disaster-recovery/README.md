@@ -2,6 +2,13 @@
 
 3-2-1 backup strategies, RTO/RPO planning, Velero, pgBackRest, AWS Backup, and DR runbooks.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreDevOps-Claude-Code
+/plugin install backup-disaster-recovery@libre-devops
+```
+
 ## Components
 
 - **Agent**: `dr-planner` -- Calculates RTO/RPO per service tier, designs backup architecture, writes DR runbooks
